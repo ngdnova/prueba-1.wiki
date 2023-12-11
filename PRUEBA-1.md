@@ -17,7 +17,7 @@ El presente documento tiene como alcance describir los componentes del Diccionar
 | asset_id | CHAR | 12 | NO | BBG000B9XRY4 | figi |
 | asset_id | CHAR | 12 | NO | BBG000B9XRY4 | figi |
 | asset_id | CHAR | 12 | NO | BBG000B9XRY4 | figi |
-
+| asset_id | CHAR | 12 | NO | BBG000B9XRY4 | figi |
 
 
 
